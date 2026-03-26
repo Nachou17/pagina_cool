@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Elegante</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #f1f5f9;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+        }
+
+        header h1 {
+            font-weight: 600;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: #cbd5f5;
+            margin-left: 25px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            flex-direction: column;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin-bottom: 30px;
+            color: #94a3b8;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background: #38bdf8;
+            border: none;
+            border-radius: 30px;
+            color: #0f172a;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0ea5e9;
+            transform: scale(1.05);
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 60px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 20px;
+            width: 250px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>MiSitio</h1>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Diseño Elegante y Moderno</h2>
+    <p>Una página limpia, minimalista y profesional que puedes usar como base para tus proyectos web.</p>
+    <button class="btn">Comenzar</button>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <h3>Diseño</h3>
+        <p>Estilo moderno con efectos suaves y colores elegantes.</p>
+    </div>
+
+    <div class="card">
+        <h3>Rápido</h3>
+        <p>Optimizado para cargar rápido y verse bien en todos los dispositivos.</p>
+    </div>
+
+    <div class="card">
+        <h3>Flexible</h3>
+        <p>Fácil de modificar y adaptar a cualquier proyecto.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 MiSitio - Todos los derechos reservados
+</footer>
+
+</body>
+</html>
